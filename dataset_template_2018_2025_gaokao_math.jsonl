@@ -1,0 +1,2 @@
+{"id": "2018-n1-q1", "year": 2018, "paper": "全国I卷", "question_type": "mcq", "question": "请将这里替换成真实的 2018 高考数学选择题题面。", "options": {"A": "选项A", "B": "选项B", "C": "选项C", "D": "选项D"}, "answer": "B", "source": "GAOKAO-Bench or your local source"}
+{"id": "2025-local-q1", "year": 2025, "paper": "你的本地补充", "question_type": "fib", "question": "请将这里替换成真实的 2025 高考数学填空题题面。", "answer": "2/3", "source": "local supplement"}
